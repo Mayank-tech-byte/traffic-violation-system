@@ -1,0 +1,8 @@
+# Dataset configuration for YOLOv8 helmet detection
+# This file should be in the dataset/ directory
+
+train: ./images/train
+val: ./images/val
+
+nc: 2
+names: ["helmet", "no_helmet"]

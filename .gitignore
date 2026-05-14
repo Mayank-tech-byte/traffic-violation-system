@@ -1,0 +1,39 @@
+# Secrets and local config
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Generated app data
+output/
+uploads/
+runs/
+violations.db
+
+# Large model artifacts
+model/*
+!model/best.pt
+!model/helmet_detection/
+model/helmet_detection/*
+!model/helmet_detection/weights/
+model/helmet_detection/weights/*
+!model/helmet_detection/weights/best.pt
+model/indian_helmet_detection/
+model/seatbelt_detection/
+dataset_indian_helmet/
+backend/yolov8n.pt
+yolov8n.pt
+yolov8s.pt
+yolov8l.pt
+
+# Misc
+.dist/
+.DS_Store
